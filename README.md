@@ -35,7 +35,7 @@ The `netizen` scope adds these claims to the ID token:
 | `netizen:citizen` | The member holds the community's membership NFT |
 | `netizen:attester` | The member holds the attester NFT |
 | `netizen:tier` | The member's tier |
-| `netizen:actor_type` | What kind of actor signed in |
+| `netizen:actor_type` | What kind of actor signed in; always `human` today |
 | `groups` | Group names derived from the above, for apps that gate on groups |
 
 Clients are registered by the community that runs the provider, through its configuration. There is no self-service registration.
